@@ -61,4 +61,4 @@ At J3K Technologies, we believe every network deserves precision and reliability
 
 When you partner with us as your **Network Closet Cable Cleanup Service Provider Georgia**, **Network Cable Testing Services Installation Partner Georgia**, and **Cable Certification Company Contractor Georgia**, you gain a partner that understands the technical and operational needs of your business network.  
 
-Choose J3K Technologies – Georgia’s trusted name for network organization, validation, and certification excellence.
+Choose J3K Technologies-Georgia’s trusted name for network organization, validation, and certification excellence.
